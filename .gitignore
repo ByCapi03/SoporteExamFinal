@@ -1,0 +1,12 @@
+# Entorno virtual y cachés
+.venv/
+__pycache__/
+*.pyc
+
+# Salida del ETL (se regenera con: python etl_archive.py). La base pesa ~138 MB (> límite de 100 MB de GitHub)
+data/
+
+# Archivos temporales de Office / sistema
+~$*
+.DS_Store
+Thumbs.db
